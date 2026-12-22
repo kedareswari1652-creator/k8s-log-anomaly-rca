@@ -1,0 +1,15 @@
+apiVersion: chaos-mesh.org/v1alpha1
+kind: NetworkChaos
+metadata:
+  name: shipping-delay
+  namespace: chaos-mesh
+spec:
+  action: delay
+  mode: all
+  duration: "5m"
+  selector:
+    namespaces: [sock-shop]
+    labelSelectors:
+      name: shipping
+  delay:
+    latency: "6s"
