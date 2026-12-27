@@ -47,7 +47,6 @@ This project is a low-cost adaptation of the paper, not an exact replication.
 - [ ] Evaluation and results
 
 ## Results
-## Results
 Preliminary results on three injected faults (payment failure, carts failure, shipping delay).
 
 | Method | Precision | Recall | F1-score |
