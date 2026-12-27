@@ -47,4 +47,15 @@ This project is a low-cost adaptation of the paper, not an exact replication.
 - [ ] Evaluation and results
 
 ## Results
-To be added after experiments.
+## Results
+Preliminary results on three injected faults (payment failure, carts failure, shipping delay).
+
+| Method | Precision | Recall | F1-score |
+|---|---|---|---|
+| LLM version 1 | 0.62 | 0.80 | 0.70 |
+| Unseen-template baseline | 0.96 | 0.90 | 0.93 |
+| LLM version 2 | 0.97 | 0.97 | 0.97 |
+
+**Root cause analysis:** the true cause was ranked first in all 29 detected fault windows.
+
+**Note:** version 2 was designed after seeing version 1 results, and the Bayesian probabilities were set by hand, so this is not a blind test.
